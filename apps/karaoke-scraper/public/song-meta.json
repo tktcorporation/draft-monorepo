@@ -71,10 +71,22 @@
 		"categories": ["洋楽"],
 		"source": "itunes"
 	},
+	"BREEEEZE GIRL||Base Ball Bear": {
+		"year": 2009,
+		"genre": "ロック",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
 	"Bad Habits [バッド・ハビッツ]||Ed Sheeran": {
 		"year": 2020,
 		"genre": "Pop",
 		"categories": ["洋楽"],
+		"source": "itunes"
+	},
+	"Beautiful Things (Nipponglish ver.) [ビューティフル・シングス]||Benson Boone": {
+		"year": 2024,
+		"genre": "ポップ",
+		"categories": ["邦楽"],
 		"source": "itunes"
 	},
 	"Beautiful Things [ビューティフル・シングス]||Benson Boone": {
@@ -238,6 +250,12 @@
 		"categories": ["邦楽"],
 		"source": "itunes"
 	},
+	"Highway||Midnight Grand Orchestra": {
+		"year": 2022,
+		"genre": "J-Pop",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
 	"Hope Is the Thing With Feathers 翼の生えた希望 [オリカラ](生音)||HOYO-MiX、ロビン、Chevy": {
 		"year": 2024,
 		"genre": "ポップ",
@@ -298,6 +316,12 @@
 		"categories": ["洋楽"],
 		"source": "itunes"
 	},
+	"Left and Right (feat. Jung Kook of BTS) [レフト・アンド・ライト]||Charlie Puth": {
+		"year": 2022,
+		"genre": "Pop",
+		"categories": ["洋楽"],
+		"source": "itunes"
+	},
 	"Lemon||米津玄師": {
 		"year": 2018,
 		"genre": "J-Pop",
@@ -320,6 +344,12 @@
 		"year": 2015,
 		"genre": "Pop",
 		"categories": ["洋楽"],
+		"source": "itunes"
+	},
+	"M(生音)||PRINCESS PRINCESS": {
+		"year": 1988,
+		"genre": "J-Pop",
+		"categories": ["邦楽"],
 		"source": "itunes"
 	},
 	"Make It Rain [メイク・イット・レイン]||Ed Sheeran": {
@@ -355,6 +385,12 @@
 	"Missing(生音)||ELLEGARDEN": {
 		"year": 2004,
 		"genre": "ロック",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
+	"Moonlightspeed||Midnight Grand Orchestra": {
+		"year": 2022,
+		"genre": "J-Pop",
 		"categories": ["邦楽"],
 		"source": "itunes"
 	},
@@ -402,6 +438,12 @@
 	},
 	"REVERSE||Mrs. GREEN APPLE": {
 		"year": 2018,
+		"genre": "ロック",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
+	"SINGING||SPYAIR": {
+		"year": 2010,
 		"genre": "ロック",
 		"categories": ["邦楽"],
 		"source": "itunes"
@@ -521,6 +563,12 @@
 		"year": 2010,
 		"genre": "Pop",
 		"categories": ["洋楽"],
+		"source": "itunes"
+	},
+	"The Beginning(生音)||ONE OK ROCK": {
+		"year": 2012,
+		"genre": "ロック",
+		"categories": ["邦楽"],
 		"source": "itunes"
 	},
 	"The Everlasting Guilty Crown||EGOIST": {
@@ -751,6 +799,12 @@
 		"categories": ["邦楽"],
 		"source": "itunes"
 	},
+	"lovin'(生音)||Mrs. GREEN APPLE": {
+		"year": 2019,
+		"genre": "ロック",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
 	"lulu.||Mrs. GREEN APPLE": {
 		"year": 2026,
 		"genre": "ロック",
@@ -931,6 +985,12 @@
 		"categories": ["邦楽"],
 		"source": "itunes"
 	},
+	"みちづれ||星街すいせい": {
+		"year": 2023,
+		"genre": "J-Pop",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
 	"よだかの星||伊東歌詞太郎": {
 		"year": 2015,
 		"categories": ["邦楽"],
@@ -984,6 +1044,11 @@
 		"categories": ["邦楽"],
 		"source": "itunes"
 	},
+	"エイリアンズ||キリンジ": {
+		"year": 2000,
+		"categories": ["邦楽"],
+		"source": "vocadb"
+	},
 	"エンゼルフィッシュ||パトリチェフ": {
 		"year": 2021,
 		"genre": "R&B／ソウル",
@@ -1023,6 +1088,12 @@
 	"ギフト||オーイシマサヨシ": {
 		"year": 2023,
 		"genre": "J-Pop",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
+	"クダリ||Mrs. GREEN APPLE": {
+		"year": 2019,
+		"genre": "ロック",
 		"categories": ["邦楽"],
 		"source": "itunes"
 	},
@@ -1162,6 +1233,12 @@
 		"categories": ["邦楽"],
 		"source": "itunes"
 	},
+	"デリヘル呼んだら君が来た||ナナホシ管弦楽団 feat.初音ミク・IA": {
+		"year": 2015,
+		"genre": "J-Pop",
+		"categories": ["ボカロ", "邦楽"],
+		"source": "itunes+vocadb"
+	},
 	"トウキョウダイバアフェイクショウ||ツミキ": {
 		"year": 2021,
 		"genre": "J-Pop",
@@ -1182,6 +1259,12 @@
 	},
 	"ノーダウト||Official髭男dism": {
 		"year": 2018,
+		"genre": "J-Pop",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
+	"バイバイレイニー||星街すいせい": {
+		"year": 2021,
 		"genre": "J-Pop",
 		"categories": ["邦楽"],
 		"source": "itunes"
@@ -1282,6 +1365,12 @@
 	},
 	"メリュー||ウォルピスカーター": {
 		"year": 2017,
+		"genre": "J-Pop",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
+	"メルティチーズフリーク||りぶ": {
+		"year": 2025,
 		"genre": "J-Pop",
 		"categories": ["邦楽"],
 		"source": "itunes"
@@ -1635,6 +1724,12 @@
 		"categories": ["ボカロ", "アニメ", "邦楽"],
 		"source": "itunes+vocadb"
 	},
+	"放送室||星街すいせい": {
+		"year": 2022,
+		"genre": "J-Pop",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
 	"斜めがけ前線||ウォルピスカーター": {
 		"year": 2020,
 		"genre": "J-Pop",
@@ -1772,6 +1867,12 @@
 		"source": "itunes"
 	},
 	"犬かキャットかで死ぬまで喧嘩しよう!||Official髭男dism": {
+		"year": 2017,
+		"genre": "J-Pop",
+		"categories": ["邦楽"],
+		"source": "itunes"
+	},
+	"異端なスター||Official髭男dism": {
 		"year": 2017,
 		"genre": "J-Pop",
 		"categories": ["邦楽"],

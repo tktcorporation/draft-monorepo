@@ -49,10 +49,38 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "singing",
+		"artist": "りぶ",
+		"score": 93.627,
+		"date": "2026/11/30 18:47",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "あとひとつ",
 		"artist": "FUNKY MONKEY BABYS",
 		"score": 93.348,
 		"date": "2025/06/30 17:28",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "115万キロのフィルム(生音)",
+		"artist": "Official髭男dism",
+		"score": 93.158,
+		"date": "2026/11/30 18:34",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "異端なスター",
+		"artist": "Official髭男dism",
+		"score": 92.885,
+		"date": "2026/11/28 10:52",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "feel my soul",
+		"artist": "小鞠知花(CV.寺澤百花)",
+		"score": 92.497,
+		"date": "2026/11/30 20:08",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -77,11 +105,25 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "エイリアンズ",
+		"artist": "キリンジ",
+		"score": 92.261,
+		"date": "2026/12/01 00:11",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "レプリカ feat.IKE",
 		"artist": "BAK",
 		"score": 92.235,
 		"date": "2026/08/30 18:28",
 		"scoringType": "精密採点DX-G"
+	},
+	{
+		"songName": "星座になれたら(生音)",
+		"artist": "結束バンド",
+		"score": 92.191,
+		"date": "2026/11/30 20:41",
+		"scoringType": "精密採点Ai"
 	},
 	{
 		"songName": "よだかの星",
@@ -102,6 +144,13 @@
 		"artist": "伊東歌詞太郎",
 		"score": 91.984,
 		"date": "2025/07/26 23:42",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "プラットホーム",
+		"artist": "Mashumairesh!![Vo&Gt.ほわん(遠野ひかる)、Vo&Gt.マシマヒメコ(夏吉ゆうこ)、Vo&Ba.デルミン(和多田美咲)、Vo&Dr.ルフユ(山根綺)]",
+		"score": 91.957,
+		"date": "2026/12/01 01:38",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -168,11 +217,25 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "TATTOO",
+		"artist": "Official髭男dism",
+		"score": 91.728,
+		"date": "2026/11/28 11:11",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "Stand By You",
 		"artist": "Official髭男dism",
 		"score": 91.709,
 		"date": "2026/10/31 13:44",
 		"scoringType": "精密採点Ai Heart"
+	},
+	{
+		"songName": "クダリ",
+		"artist": "Mrs. GREEN APPLE",
+		"score": 91.649,
+		"date": "2026/12/01 00:38",
+		"scoringType": "精密採点Ai"
 	},
 	{
 		"songName": "春に一番近い街",
@@ -217,6 +280,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "Pretender",
+		"artist": "Official髭男dism",
+		"score": 91.325,
+		"date": "2026/11/28 10:59",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "小さな恋のうた",
 		"artist": "MONGOL800",
 		"score": 91.319,
@@ -250,6 +320,13 @@
 		"score": 91.27,
 		"date": "2026/04/15 15:23",
 		"scoringType": "精密採点DX-G"
+	},
+	{
+		"songName": "M(生音)",
+		"artist": "PRINCESS PRINCESS",
+		"score": 91.261,
+		"date": "2026/12/01 00:47",
+		"scoringType": "精密採点Ai"
 	},
 	{
 		"songName": "白い雪 (Winter ver.)",
@@ -357,6 +434,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "The Beginning(生音)",
+		"artist": "ONE OK ROCK",
+		"score": 90.959,
+		"date": "2026/11/30 20:20",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "Cry Baby",
 		"artist": "Official髭男dism",
 		"score": 90.903,
@@ -389,6 +473,20 @@
 		"artist": "優里",
 		"score": 90.768,
 		"date": "2025/07/27 01:15",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "Universe",
+		"artist": "Official髭男dism",
+		"score": 90.764,
+		"date": "2026/11/28 11:06",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "ray(生音)",
+		"artist": "BUMP OF CHICKEN",
+		"score": 90.759,
+		"date": "2026/12/01 00:24",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -532,6 +630,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "フラストレーション",
+		"artist": "りぶ",
+		"score": 90.287,
+		"date": "2026/11/30 18:57",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "瞬き(生音)",
 		"artist": "back number",
 		"score": 90.275,
@@ -578,6 +683,13 @@
 		"artist": "Official髭男dism",
 		"score": 90.226,
 		"date": "2025/09/27 12:40",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "メルティチーズフリーク",
+		"artist": "りぶ",
+		"score": 90.213,
+		"date": "2026/11/30 18:53",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -742,6 +854,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "デリヘル呼んだら君が来た",
+		"artist": "ナナホシ管弦楽団 feat.初音ミク・IA",
+		"score": 89.621,
+		"date": "2026/11/30 19:09",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "ワールド・ランプシェード",
 		"artist": "buzzG feat.GUMI",
 		"score": 89.62,
@@ -903,6 +1022,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "SINGING",
+		"artist": "SPYAIR",
+		"score": 89.166,
+		"date": "2026/11/30 20:47",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "If I Can't Have You (Nipponglish ver.) [イフ・アイ・キャント・ハヴ・ユー]",
 		"artist": "Shawn Mendes",
 		"score": 89.153,
@@ -928,6 +1054,13 @@
 		"artist": "Vaundy",
 		"score": 89.124,
 		"date": "2025/09/27 12:54",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "アカシア(生音)",
+		"artist": "BUMP OF CHICKEN",
+		"score": 89.12,
+		"date": "2026/12/01 00:18",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -1001,6 +1134,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "Highway",
+		"artist": "Midnight Grand Orchestra",
+		"score": 88.76,
+		"date": "2026/12/01 01:58",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "ソラゴト",
 		"artist": "明透",
 		"score": 88.756,
@@ -1033,6 +1173,13 @@
 		"artist": "Ed Sheeran",
 		"score": 88.719,
 		"date": "2025/06/23 00:07",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "ノーダウト",
+		"artist": "Official髭男dism",
+		"score": 88.713,
+		"date": "2026/11/30 18:42",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -1096,6 +1243,13 @@
 		"artist": "結束バンド",
 		"score": 88.545,
 		"date": "2025/07/09 11:46",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "We are",
+		"artist": "ONE OK ROCK",
+		"score": 88.524,
+		"date": "2026/11/30 20:30",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -1197,6 +1351,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "BREEEEZE GIRL",
+		"artist": "Base Ball Bear",
+		"score": 88.289,
+		"date": "2026/12/01 00:33",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "センチメントリバース",
 		"artist": "りぶ",
 		"score": 88.274,
@@ -1274,10 +1435,24 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "パラボラ",
+		"artist": "Official髭男dism",
+		"score": 88.03,
+		"date": "2026/11/28 11:18",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "TATTOO",
 		"artist": "Official髭男dism",
 		"score": 88.023,
 		"date": "2026/11/07 14:36",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "ソワレ",
+		"artist": "星街すいせい",
+		"score": 88.022,
+		"date": "2026/12/01 02:08",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -1376,6 +1551,13 @@
 		"artist": "Official髭男dism",
 		"score": 87.864,
 		"date": "2025/06/30 13:34",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "TATTOO",
+		"artist": "Official髭男dism",
+		"score": 87.846,
+		"date": "2026/12/01 01:08",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -1484,6 +1666,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "lovin'(生音)",
+		"artist": "Mrs. GREEN APPLE",
+		"score": 87.504,
+		"date": "2026/12/01 00:03",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "HELP!!",
 		"artist": "Kobo Kanaeru",
 		"score": 87.466,
@@ -1516,6 +1705,13 @@
 		"artist": "トゲナシトゲアリ",
 		"score": 87.357,
 		"date": "2025/10/21 20:17",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "月に向かって撃て",
+		"artist": "星街すいせい",
+		"score": 87.35,
+		"date": "2026/11/30 19:04",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -1596,6 +1792,20 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "放送室",
+		"artist": "星街すいせい",
+		"score": 87.064,
+		"date": "2026/12/01 02:13",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "夜を待つよ",
+		"artist": "Midnight Grand Orchestra",
+		"score": 87.04,
+		"date": "2026/12/01 01:49",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "旅路",
 		"artist": "藤井 風",
 		"score": 87.019,
@@ -1673,6 +1883,13 @@
 		"scoringType": "精密採点DX-G"
 	},
 	{
+		"songName": "なにが悪い(生音)",
+		"artist": "結束バンド",
+		"score": 86.914,
+		"date": "2026/11/30 20:36",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "Try add",
 		"artist": "Nornis",
 		"score": 86.906,
@@ -1712,6 +1929,20 @@
 		"artist": "+Plus",
 		"score": 86.81,
 		"date": "2025/09/13 03:11",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "抜錨",
+		"artist": "ナナホシ管弦楽団 feat.巡音ルカ",
+		"score": 86.809,
+		"date": "2026/11/30 19:56",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "バイバイレイニー",
+		"artist": "星街すいせい",
+		"score": 86.8,
+		"date": "2026/12/01 02:04",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -1775,6 +2006,13 @@
 		"artist": "Ed Sheeran",
 		"score": 86.588,
 		"date": "2025/09/27 12:36",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "Stand Out Fit In",
+		"artist": "ONE OK ROCK",
+		"score": 86.563,
+		"date": "2026/11/30 20:26",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -2268,6 +2506,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "Moonlightspeed",
+		"artist": "Midnight Grand Orchestra",
+		"score": 84.623,
+		"date": "2026/12/01 01:54",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "旅路",
 		"artist": "藤井 風",
 		"score": 84.534,
@@ -2370,6 +2615,13 @@
 		"artist": "星街すいせい",
 		"score": 84.094,
 		"date": "2025/06/23 00:37",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "Left and Right (feat. Jung Kook of BTS) [レフト・アンド・ライト]",
+		"artist": "Charlie Puth",
+		"score": 84.093,
+		"date": "2026/12/01 00:55",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -2639,6 +2891,13 @@
 		"scoringType": "精密採点Ai"
 	},
 	{
+		"songName": "みちづれ",
+		"artist": "星街すいせい",
+		"score": 82.371,
+		"date": "2026/12/01 02:22",
+		"scoringType": "精密採点Ai"
+	},
+	{
 		"songName": "a.m.3:21- From THE FIRST TAKE",
 		"artist": "yama",
 		"score": 82.363,
@@ -2671,6 +2930,13 @@
 		"artist": "星街すいせい",
 		"score": 82.175,
 		"date": "2025/09/13 02:04",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "Woke Up In Love [ウォーク・アップ・イン・ラヴ]",
+		"artist": "Kygo, Gryffin, Calum Scott",
+		"score": 82.146,
+		"date": "2026/12/01 01:33",
 		"scoringType": "精密採点Ai"
 	},
 	{
@@ -2748,6 +3014,13 @@
 		"artist": "Nornis",
 		"score": 81.346,
 		"date": "2025/08/02 21:20",
+		"scoringType": "精密採点Ai"
+	},
+	{
+		"songName": "Beautiful Things (Nipponglish ver.) [ビューティフル・シングス]",
+		"artist": "Benson Boone",
+		"score": 81.141,
+		"date": "2026/12/01 01:01",
 		"scoringType": "精密採点Ai"
 	},
 	{
